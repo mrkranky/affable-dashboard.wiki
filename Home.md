@@ -11,7 +11,17 @@
 
 ![](https://preview.ibb.co/k0wt29/Screen_Shot_2018_09_11_at_4_15_32_AM.png)
 
-https://ibb.co/cQg49p
-https://ibb.co/js2paU
-https://ibb.co/cw86N9
-https://ibb.co/izZfh9
+***
+* Time series graph of follower count of the influencer
+
+![](https://preview.ibb.co/npVxUp/Screen_Shot_2018_09_11_at_4_19_06_AM.png)
+
+***
+* Time series graph of following count of the influencer
+
+![](https://preview.ibb.co/fdALh9/Screen_Shot_2018_09_11_at_4_19_43_AM.png)
+
+***
+* Time series graph of follower ratio of the influencer
+
+![](https://preview.ibb.co/fnfaFU/Screen_Shot_2018_09_11_at_4_20_05_AM.png)
